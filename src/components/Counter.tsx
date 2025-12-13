@@ -3,6 +3,8 @@ import { useStore } from '../store/useStore'
 import { channel } from '../saga/channel'
 
 export default function Counter() {
+  
+  
   const { count, increment, decrement, incrementAsync } = useStore()
 
   return (
