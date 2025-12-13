@@ -20,7 +20,8 @@ export const paymentApi = {
 
     // Simulate 80% success rate
     const isSuccess = Math.random() > 0.2
-
+    
+    
     if (isSuccess) {
       return {
         transactionId: `TXN-${Date.now()}-${Math.random().toString(36).substring(7)}`,

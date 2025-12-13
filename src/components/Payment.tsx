@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { usePaymentStore } from '../store/usePaymentStore'
 
 export default function Payment() {
+  
   const [amount, setAmount] = useState('100')
   const { status, transactionId, error, startPayment, resetPayment } = usePaymentStore()
 
@@ -9,6 +10,7 @@ export default function Payment() {
     e.preventDefault()
     const parsedAmount = parseFloat(amount)
     if (!isNaN(parsedAmount) && parsedAmount > 0) {
+      
       startPayment(parsedAmount)
     }
   }
